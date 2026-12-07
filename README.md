@@ -1,0 +1,55 @@
+# QPrompter landing page
+
+A static promotional website for [QPrompter](https://github.com/theponytailguy/qprompter), a Chrome extension for queuing prompts in AI chat tabs.
+
+[Website](https://qprompter-page.vercel.app) · [Extension source and installation](https://github.com/theponytailguy/qprompter#quick-start) · [Interactive demo site](https://github.com/theponytailguy/qprompter-site)
+
+## What this repository contains
+
+This repository contains the landing page, branding assets, privacy and terms pages, and static hosting configuration. The extension runtime and its test suite live in [`qprompter`](https://github.com/theponytailguy/qprompter).
+
+The separate [`qprompter-site`](https://github.com/theponytailguy/qprompter-site) repository contains another promotional site with a simulated prompt-queue preview.
+
+## Run locally
+
+The site uses HTML, CSS, and JavaScript and has no package installation or build step.
+
+```bash
+git clone https://github.com/theponytailguy/qprompter-page.git
+cd qprompter-page
+python3 -m http.server 4173
+```
+
+Open [http://localhost:4173](http://localhost:4173).
+
+## Project structure
+
+| Path | Purpose |
+|---|---|
+| `index.html` | Main landing page, including inline styles and scripts. |
+| `style.css`, `app.js` | Shared presentation and interaction files. |
+| `privacy.html`, `terms.html`, `legal.css` | Legal-information pages and their styling. |
+| `assets/` | Logos, icons, and other images. |
+| `404.html` | Custom not-found page. |
+| `robots.txt`, `sitemap.xml` | Search-crawler metadata. |
+| `.github/workflows/static.yml` | GitHub Pages deployment workflow for `main`. |
+| `_redirects`, `.htaccess` | Hosting-specific routing files. |
+| `*.ps1`, `format_html.*` | Maintenance utilities; not required to serve the website. |
+
+## Deployment notes
+
+The repository homepage points to [qprompter-page.vercel.app](https://qprompter-page.vercel.app). The repository also includes a GitHub Pages workflow that publishes static files from `main`.
+
+Use the appropriate routing configuration for your chosen host: `_redirects` and `.htaccess` are not interchangeable. The sitemap and some routing rules currently reference `qprompter.com`; review those values when choosing the canonical deployment address. Root-relative asset links also need consideration when serving from a repository subpath.
+
+## Making changes
+
+1. Serve the repository locally.
+2. Check navigation, download links, mobile layout, and the privacy and terms pages.
+3. Keep extension feature descriptions consistent with the [extension README](https://github.com/theponytailguy/qprompter) and [product audit](https://github.com/theponytailguy/qprompter/blob/main/PRODUCT-AUDIT.md).
+4. Submit website changes here and extension changes to the extension repository.
+
+## License
+
+This website repository does not currently include a license file. The extension's MIT license is documented in [its own repository](https://github.com/theponytailguy/qprompter/blob/main/LICENSE).
+
