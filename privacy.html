@@ -24,30 +24,18 @@
   <meta name="twitter:description"
     content="Privacy Policy for Qprompter Chrome extension. Read about our local-first privacy commitment: zero data collection, zero tracking, and local-only storage.">
   <meta name="twitter:image" content="https://qprompter.com/og-image.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Instrument+Mono:ital,wght@0,400;0,500;1,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&display=swap"
-    rel="stylesheet">
   <link rel="stylesheet" href="legal.css">
 
 </head>
 
 <body>
 
-  <div id="cursor-dot"></div>
-  <div id="cursor-ring"></div>
-
   <!-- NAV -->
   <nav>
     <a class="nav-brand" href="index.html">
-      <div class="nav-logo">
-        <img src="assets/logo_white.png" alt="Qprompter Logo"
-          style="width: 18px; height: 18px; object-fit: contain;">
-      </div>
-      <span class="nav-wordmark">Q<em>prompter</em></span>
+      <span class="nav-logo"></span><span class="nav-wordmark">QPrompter</span>
     </a>
-    <!-- TODO: update to CWS link -->
-    <a href="https://github.com/designisland2026/qprompter" class="nav-pill">Add to Chrome</a>
+    <a href="index.html#install" class="nav-pill">Install for Chrome</a>
   </nav>
 
   <!-- HERO -->
@@ -369,7 +357,7 @@
   <footer>
     <a href="index.html" class="footer-brand"
       style="display: flex; align-items: center; gap: 8px; text-decoration: none;">
-      <img src="assets/logo_white.png" alt="Qprompter Logo" width="22" height="22"
+      <img src="assets/qp.svg" alt="Qprompter Logo" width="22" height="22"
         style="border-radius: 4px; object-fit: contain;">
       <span>Designisland Studio</span>
     </a>
@@ -379,28 +367,10 @@
       <a href="terms.html">Terms</a>
       <a href="privacy.html" class="active">Privacy</a>
     </div>
-    <div class="footer-mv3">MV3 Certified</div>
+    <div class="footer-mv3">Manifest V3</div>
   </footer>
 
   <script>
-    const dot = document.getElementById('cursor-dot');
-    const ring = document.getElementById('cursor-ring');
-    let rx = 0, ry = 0;
-    document.addEventListener('mousemove', e => {
-      dot.style.left = e.clientX + 'px';
-      dot.style.top = e.clientY + 'px';
-      rx += (e.clientX - rx) * 0.12;
-      ry += (e.clientY - ry) * 0.12;
-      ring.style.left = rx + 'px';
-      ring.style.top = ry + 'px';
-      requestAnimationFrame(() => {
-        rx += (parseFloat(dot.style.left) - rx) * 0.12;
-        ry += (parseFloat(dot.style.top) - ry) * 0.12;
-        ring.style.left = rx + 'px';
-        ring.style.top = ry + 'px';
-      });
-    });
-
     const sections = document.querySelectorAll('.legal-section');
     const tocLinks = document.querySelectorAll('.toc-item a');
     const observer = new IntersectionObserver(entries => {
