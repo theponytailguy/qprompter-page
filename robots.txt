@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /404.html
 
-Sitemap: https://qprompter.com/sitemap.xml
+Sitemap: https://qprompter-page.vercel.app/sitemap.xml

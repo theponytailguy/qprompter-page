@@ -3,14 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>QPrompter — A prompt queue for Chrome</title>
-  <meta name="description" content="Queue prompts for ChatGPT, Claude and Gemini in Chrome. Wait for replies, run separate queues in the background and reuse 100 templates. Free and open source.">
-  <meta name="theme-color" content="#080809">
+  <title>QPrompter · Chrome prompt queue for ChatGPT, Claude and Gemini</title>
+  <meta name="description" content="Queue prompts in Chrome, wait for replies and reuse 100 templates. Try three sample workflows and install the free, open-source QPrompter extension.">
+  <link rel="canonical" href="https://qprompter-page.vercel.app/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="QPrompter — Queue prompts. Keep working.">
-  <meta property="og:description" content="Run a series of prompts in your AI chat while you work in another tab. Try the interactive demo.">
-  <meta property="og:image" content="assets/qprompter-og.png">
+  <meta property="og:site_name" content="QPrompter">
+  <meta property="og:url" content="https://qprompter-page.vercel.app/">
+  <meta property="og:title" content="QPrompter · Chrome prompt queue for ChatGPT, Claude and Gemini">
+  <meta property="og:description" content="Queue prompts in Chrome, wait for replies and reuse 100 templates. Try three sample workflows and install the free, open-source QPrompter extension.">
+  <meta property="og:image" content="https://qprompter-page.vercel.app/assets/qprompter-og.png">
+  <meta property="og:image:alt" content="QPrompter logo">
   <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="QPrompter · Chrome prompt queue for ChatGPT, Claude and Gemini">
+  <meta name="twitter:description" content="Queue prompts in Chrome, wait for replies and reuse 100 templates. Try three sample workflows and install the free, open-source QPrompter extension.">
+  <meta name="twitter:image" content="https://qprompter-page.vercel.app/assets/qprompter-og.png">
+  <meta name="twitter:image:alt" content="QPrompter logo">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "QPrompter",
+      "url": "https://qprompter-page.vercel.app/",
+      "description": "Queue prompts in Chrome, wait for replies and reuse 100 templates. Try three sample workflows and install the free, open-source QPrompter extension.",
+      "applicationCategory": "BrowserApplication",
+      "operatingSystem": "Desktop with Google Chrome 120 or newer",
+      "softwareRequirements": "Google Chrome 120 or newer",
+      "installUrl": "https://qprompter-page.vercel.app/#install",
+      "image": "https://qprompter-page.vercel.app/assets/qprompter-og.png",
+      "license": "https://github.com/theponytailguy/qprompter/blob/main/LICENSE",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Per-tab prompt queues",
+        "Response waiting",
+        "Prompt templates",
+        "Text file import"
+      ]
+    }
+  </script>
+  <meta name="theme-color" content="#080809">
   <link rel="icon" type="image/svg+xml" href="assets/qp.svg">
   <link rel="apple-touch-icon" href="assets/qprompter-touch-icon.png">
   <link rel="preload" href="assets/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin>
@@ -62,7 +96,7 @@
         <div class="intro">
           <div class="eyebrow">Chrome extension <span class="divider">/</span> <span class="spectrum">v1.5.0</span></div>
           <h1 id="title">Queue prompts.<br><em>Keep working.</em></h1>
-          <p>Write your prompts in one go. QPrompter can wait for each reply and send the next prompt while you work in another tab.</p>
+          <p>Queue prompts in Chrome. QPrompter can wait for each reply and send the next prompt while you work in another tab.</p>
           <div class="actions">
             <a class="primary" href="#install"><svg class="icon" aria-hidden="true"><use href="#chrome"/></svg>Install for Chrome</a>
             <a href="#how-it-works" class="watch"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>Try the demo</a>
@@ -106,7 +140,7 @@
           <p class="fine">This preview uses sample replies and shorter delays. Nothing is sent to an AI service.</p>
           <div class="sample-save">
             <a class="quiet" id="save-sample" download="qprompter-video.txt"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Save queue as .txt</a>
-            <span>Open it with Import .txt in QPrompter.</span>
+            <span>Choose Import .txt in QPrompter or <a href="https://theponytailguy.github.io/qprompter-site/#demo">try the editable demo</a>.</span>
           </div>
         </div>
         <noscript>In Chrome, open the extension, add each prompt to the queue and choose Start. Enable JavaScript to try the demo here.</noscript>

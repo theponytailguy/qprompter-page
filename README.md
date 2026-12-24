@@ -1,14 +1,18 @@
-# QPrompter landing page
+# QPrompter for Chrome · Prompt templates and installation guide
 
-A static promotional website for [QPrompter](https://github.com/theponytailguy/qprompter), a Chrome extension for queuing prompts in AI chat tabs.
+Queue a video script, a study session or a SQL exercise in ChatGPT, Claude or Gemini. This site lets you try three sample workflows, save the prompts as text and load them into the [QPrompter Chrome extension](https://github.com/theponytailguy/qprompter).
 
-[Website](https://qprompter-page.vercel.app) · [Extension source and installation](https://github.com/theponytailguy/qprompter#quick-start) · [Interactive demo site](https://github.com/theponytailguy/qprompter-site)
+**[Try the sample queues](https://qprompter-page.vercel.app/#how-it-works)** · [Customize a prompt](https://qprompter-page.vercel.app/#templates) · [Install for desktop Chrome](https://qprompter-page.vercel.app/#install)
 
-## What this repository contains
+## Take a sample from the website to your chat
 
-This repository contains the landing page, branding assets, privacy and terms pages, and static hosting configuration. The extension runtime and its test suite live in [`qprompter`](https://github.com/theponytailguy/qprompter).
+1. Choose **Video script**, **Study session** or **SQL practice** and press **Start demo**. The replies are scripted.
+2. Select **Save queue as .txt**. Each line is one prompt.
+3. [Install the extension](https://github.com/theponytailguy/qprompter#quick-start), open a supported chat and choose **Import .txt** in the side panel. Review the prompts before starting.
 
-The separate [`qprompter-site`](https://github.com/theponytailguy/qprompter-site) repository contains another promotional site with a simulated prompt-queue preview.
+For an editable simulation, [try the queue sandbox](https://theponytailguy.github.io/qprompter-site/#demo). For the extension runtime, compatibility notes and tests, visit the [source repository](https://github.com/theponytailguy/qprompter).
+
+[Privacy policy](https://qprompter-page.vercel.app/privacy.html) · [Terms of service](https://qprompter-page.vercel.app/terms.html)
 
 ## Run locally
 
@@ -50,7 +54,7 @@ The examples are drawn from QPrompter 1.5.0. On a new extension release, check t
 
 The repository homepage points to [qprompter-page.vercel.app](https://qprompter-page.vercel.app). The repository also includes a GitHub Pages workflow that publishes static files from `main`.
 
-Use the appropriate routing configuration for your chosen host: `_redirects` and `.htaccess` are not interchangeable. The sitemap and some routing rules currently reference `qprompter.com`; review those values when choosing the canonical deployment address. Root-relative asset links also need consideration when serving from a repository subpath.
+The canonical pages, share images, robots file and sitemap use the repository homepage on Vercel. GitHub Pages serves the same site from a project subpath, so keep asset links relative. When changing domains, update these URLs together. The Apache and static-host routing files only apply on hosts that support them.
 
 ## Making changes
 
@@ -62,4 +66,3 @@ Use the appropriate routing configuration for your chosen host: `_redirects` and
 ## License
 
 This website repository does not currently include a license file. The extension's MIT license is documented in [its own repository](https://github.com/theponytailguy/qprompter/blob/main/LICENSE).
-
