@@ -26,8 +26,9 @@ Open [http://localhost:4173](http://localhost:4173).
 
 | Path | Purpose |
 |---|---|
-| `index.html` | Main landing page, including inline styles and scripts. |
-| `style.css`, `app.js` | Shared presentation and interaction files. |
+| `index.html` | Landing page content, navigation, install guide and FAQ. |
+| `style.css`, `app.js` | Page styling, sample queue, prompt editor and controls. |
+| `glyphs.js` | Canvas animation with a static fallback and reduced motion support. |
 | `privacy.html`, `terms.html`, `legal.css` | Legal-information pages and their styling. |
 | `assets/` | Logos, icons, and other images. |
 | `404.html` | Custom not-found page. |
@@ -35,6 +36,15 @@ Open [http://localhost:4173](http://localhost:4173).
 | `.github/workflows/static.yml` | GitHub Pages deployment workflow for `main`. |
 | `_redirects`, `.htaccess` | Hosting-specific routing files. |
 | `*.ps1`, `format_html.*` | Maintenance utilities; not required to serve the website. |
+
+## Demo and assets
+
+The queue and prompt examples run in the browser. The demo uses scripted replies and shorter timing. Each sample can be saved as a plain text queue for the extension’s **Import .txt** command. The theme preference is stored locally when available. No AI requests or analytics are required.
+
+The examples are drawn from QPrompter 1.5.0. On a new extension release, check the download path, version, size, templates and compatibility notes in this repository against the extension’s README and product audit.
+
+- [JetBrains Mono](https://github.com/google/fonts/tree/main/ofl/jetbrainsmono) is served as Latin WOFF2 subsets. See [SIL Open Font License](assets/fonts/OFL.txt).
+- The OpenAI, Claude and Gemini marks are from [Lobe Icons](https://github.com/lobehub/lobe-icons). See [MIT license](assets/lobe-icons-LICENSE.txt). All brand marks belong to their respective owners.
 
 ## Deployment notes
 
